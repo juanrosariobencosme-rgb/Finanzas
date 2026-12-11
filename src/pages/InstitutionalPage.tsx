@@ -233,7 +233,7 @@ export function InstitutionalPage({ pageKey, onNavigate }: InstitutionalPageProp
               <strong>Acceso libre sin recolección de datos personales:</strong> Puedes leer todas las guías educativas de MontoClaro sin registrarte, sin iniciar sesión ni entregar datos bancarios o fiscales.
             </p>
             <p>
-              Las preferencias visuales (como el modo claro u oscuro) se guardan únicamente en el almacenamiento local (<code className="text-xs">LocalStorage</code>) de tu navegador. Los videos educativos se abren directamente en YouTube cuando eliges reproducirlos.
+              Las preferencias visuales (como el modo claro u oscuro) se guardan únicamente en el almacenamiento local (<code className="text-xs">LocalStorage</code>) de tu navegador. Las reproducciones de videos educativos integrados desde YouTube utilizan el dominio <code className="text-xs">youtube-nocookie.com</code> para minimizar el seguimiento previo al reproducir.
             </p>
             <p className="text-xs text-[#4A625B] dark:text-[#9CB8B0]">
               Titular responsable configurable antes del lanzamiento: {SITE_CONFIG.institutional.operatorName} ({SITE_CONFIG.institutional.contactEmail}).
@@ -291,8 +291,8 @@ export function InstitutionalPage({ pageKey, onNavigate }: InstitutionalPageProp
                 'Las guías citan normativa y publicaciones vigentes de Banco Central de la República Dominicana (BCRD), ProUsuario de la Superintendencia de Bancos (SB), Superintendencia del Mercado de Valores (SIMV), DGII, TSS, Ministerio de Trabajo y reportes de la OCDE/INFE.',
               ],
               [
-                '¿Cómo seleccionan los videos de YouTube incluidos en las guías?',
-                'Incluimos únicamente videos educativos verificados de instituciones oficiales y canales educativos reconocidos en español (como BCRD, ProUsuario RD, Khan Academy en Español y Banco de México) que complementan cada tema paso a paso. Se abren directamente en YouTube para evitar bloqueos de reproducción.',
+                '¿Cómo seleccionan los videos de YouTube integrados en las guías?',
+                'Incluimos únicamente videos educativos verificados de instituciones oficiales y canales educativos reconocidos en español (como BCRD, ProUsuario RD, Khan Academy en Español y Banco de México) que complementan cada tema paso a paso.',
               ],
             ].map(([q, a]) => (
               <div key={q} className="border-b border-[#EEF3F1] dark:border-[#17332C] pb-4 last:border-b-0">

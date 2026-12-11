@@ -212,19 +212,17 @@ export function GuideDetailPage({ guide, onNavigate }: GuideDetailPageProps) {
               </a>
             </div>
 
-            <a
-              href={`https://www.youtube.com/watch?v=${guide.video.youtubeId}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Reproducir ${guide.video.title} en YouTube`}
-              className="group aspect-video w-full overflow-hidden rounded-lg bg-gradient-to-br from-[#0B3028] via-[#124D3E] to-[#16836C] flex flex-col items-center justify-center gap-3 text-white shadow-inner focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#39D5A2] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#081915]"
-            >
-              <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/95 text-[#0B3028] shadow-lg transition-transform group-hover:scale-105">
-                <PlayCircle className="h-9 w-9" aria-hidden="true" />
-              </span>
-              <span className="font-bold text-sm sm:text-base">Reproducir video en YouTube</span>
-              <span className="text-xs text-[#DCEAE5]">Se abrirá en una pestaña nueva</span>
-            </a>
+            <div className="aspect-video w-full overflow-hidden rounded-lg bg-[#0B3028]">
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${guide.video.youtubeId}`}
+                title={guide.video.title}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                loading="lazy"
+                className="w-full h-full border-0"
+              />
+            </div>
 
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#4A625B] dark:text-[#A9C4BC]">
               <p className="leading-relaxed">{guide.video.summary}</p>
