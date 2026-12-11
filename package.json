@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "npm run build:cloudflare",
     "build:deploy": "tsx scripts/generate-seo-and-dist.ts --sitemap && vite build && tsx scripts/generate-seo-and-dist.ts --postbuild",
     "build:cloudflare": "tsx scripts/generate-seo-and-dist.ts --sitemap && vite build && tsx scripts/generate-seo-and-dist.ts --postbuild --skip-zip",
     "test": "tsx tests/financial.test.ts",
