@@ -20,7 +20,7 @@ const HOME_FAQS = [
   },
   {
     q: '¿Cómo funcionan los videos explicativos integrados en las guías?',
-    a: 'Cada tema clave incluye un video educativo en español seleccionado de canales institucionales y académicos verificados (como BCRD, ProUsuario RD, Khan Academy en Español y Banxico Educa), integrado de forma segura con youtube-nocookie.com y con enlace directo alternativo.',
+    a: 'Cada tema clave incluye un video educativo en español seleccionado de canales institucionales y académicos verificados (como BCRD, ProUsuario RD, Khan Academy en Español y Banxico Educa). El enlace abre el video directamente en YouTube para evitar bloqueos de reproducción embebida.',
   },
   {
     q: '¿Puedo aprovechar estas guías si vivo fuera de República Dominicana?',
