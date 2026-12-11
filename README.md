@@ -41,9 +41,15 @@ npm run build:deploy
 
 ## Publicación gratuita en Cloudflare Pages
 
-1. Ejecuta `npm run build:deploy` (o conecta tu repositorio Git en Cloudflare Pages).
+Este repositorio incluye `wrangler.toml` y puede desplegarse mediante Cloudflare Pages:
+
+1. Conecta el repositorio en Cloudflare Pages.
 2. Configura:
-   - **Build command**: `npm run build:deploy`
+   - **Build command**: `npm run build:cloudflare`
    - **Build output directory**: `dist`
-3. Alternativamente, sube directamente el archivo `montoclaro-deploy.zip` o la carpeta `dist/` mediante **Cloudflare Pages Direct Upload** (`wrangler pages deploy dist`).
-4. Cloudflare Pages aplicará automáticamente `dist/_headers` (CSP, HSTS, X-Content-Type-Options, caché inmutable) y `dist/_redirects`.
+   - **Node.js version**: `22`
+3. Despliega la rama `main`.
+
+Cloudflare Pages aplicará automáticamente `dist/_headers` (CSP, HSTS, X-Content-Type-Options, caché inmutable) y `dist/_redirects`.
+
+Para una subida manual, ejecuta `npm run build:deploy` y usa el archivo `montoclaro-deploy.zip` o la carpeta `dist/` mediante **Cloudflare Pages Direct Upload** (`wrangler pages deploy dist`).

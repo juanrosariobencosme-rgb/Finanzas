@@ -254,7 +254,9 @@ function postbuildDist(): void {
     )
   );
 
-  buildZip(DIST_DIR, path.join(ROOT, 'montoclaro-deploy.zip'));
+  if (!process.argv.includes('--skip-zip')) {
+    buildZip(DIST_DIR, path.join(ROOT, 'montoclaro-deploy.zip'));
+  }
 }
 
 const args = process.argv.slice(2);
