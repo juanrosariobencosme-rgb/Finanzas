@@ -53,3 +53,16 @@ Este repositorio incluye `wrangler.toml` y puede desplegarse mediante Cloudflare
 Cloudflare Pages aplicará automáticamente `dist/_headers` (CSP, HSTS, X-Content-Type-Options, caché inmutable) y `dist/_redirects`.
 
 Para una subida manual, ejecuta `npm run build:deploy` y usa el archivo `montoclaro-deploy.zip` o la carpeta `dist/` mediante **Cloudflare Pages Direct Upload** (`wrangler pages deploy dist`).
+
+## Publicación gratuita en Netlify
+
+Este repositorio incluye `netlify.toml`. Para desplegarlo:
+
+1. Importa el repositorio en Netlify.
+2. Netlify detectará automáticamente:
+   - **Build command**: `npm run build`
+   - **Publish directory**: `dist`
+   - **Node.js version**: `22`
+3. Despliega la rama `main`.
+
+El archivo `dist/_redirects` mantiene las rutas SPA y `dist/_headers` aplica los encabezados de seguridad.
